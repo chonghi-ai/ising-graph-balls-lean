@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.olean
+*.ilean
+.lake/
+replay.*/
+/evidence/.DS_Store
+!/evidence/
+!/evidence/logs/
+!/evidence/logs/*

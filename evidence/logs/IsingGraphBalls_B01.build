@@ -1,0 +1,6 @@
+'IsingGraphBalls.graph_ball_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingGraphBalls.shell_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingGraphBalls.bin_iff_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingGraphBalls.shell_bin_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingGraphBalls.graph_ball_shells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingGraphBalls.FiniteShell.conditional_graph_ball_decay' depends on axioms: [propext, Classical.choice, Quot.sound]

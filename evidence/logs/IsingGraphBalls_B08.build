@@ -1,0 +1,10 @@
+'IsingGraphBalls.Review.pinching_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingGraphBalls.Review.unmarked_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingGraphBalls.Review.complete_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingGraphBalls.Review.comparison_nine_fifths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingGraphBalls.Review.one_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingGraphBalls.Review.coefficient_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingGraphBalls.Review.coefficient_sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingGraphBalls.Review.coefficient_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingGraphBalls.Review.coefficient_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+Batch 08 dependency checks passed.

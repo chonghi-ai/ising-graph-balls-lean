@@ -1,0 +1,276 @@
+batch	root	symbols	required	excluded
+28	V6.square_from_positive_radii	S	Gibbs.include_radius_zero	
+28	V6.lemma_two	-	Audit.geometry_v4	
+28	V6.equation_three	S	Gibbs.eq2_implies_eq3	
+28	V6.lemma_three	S	Gibbs.lemma3 Gibbs.eq2_implies_eq3	
+28	V6.equation_four	-	Dynamics.equation_four	
+28	V6.classical_fast	S	Dynamics.rapid_of_eq2	Dynamics.equation_four
+28	V6.censored_route	S	Dynamics.equation_four Dynamics.rapid_by_censoring	
+28	V6.classical_slow	FC2	Slow.phi_ge_one Slow.mag_lower Slow.explicit_lower Slow.not_uniform_polylog	
+28	V6.theorem_one	SFC2	V6.classical_fast V6.classical_slow Slow.polylog_iff	
+28	V6.equation_seven	-	BallLayers.label_iff Davies.balanced_gain	
+28	V6.gain_and_loss	-	Davies.balanced_gain	
+28	V6.resampling_floor	-	Davies.rate_floor Davies.rate_matches	
+28	V6.rate_interval	-	V6.resampling_floor	
+28	V6.distance_separates	-		
+28	V6.no_activity	-	V6.distance_separates Davies.matrix_initial PropositionFive.no_sites	
+28	V6.matrix_distance	-	Davies.matrix_supremum	
+28	V6.limit_all	-	Davies.trace_convergence	
+28	V6.equation_five	-	Review.comparison_nine_fifths	Davies.no_dephasing Audit.comparison_two
+28	V6.positive_dephasing	-	Davies.with_dephasing Davies.factor_two	
+28	V6.quantum_linear	S	V6.equation_five V6.positive_dephasing	Davies.rapid_bound Davies.ball_comparison
+28	V6.quantum_fast	S	V6.quantum_linear	
+28	V6.quantum_slow	FC2	Davies.ball_lower Davies.no_polynomial Davies.no_polylog Slow.phi_ge_one	
+28	V6.corollary_four	SFC2	V6.quantum_fast V6.quantum_slow	
+28	V6.joint_phase	SFC2	V6.theorem_one V6.corollary_four	
+28	V6.beta_zero	S	Gibbs.zero_beta_square	
+28	V6.word_comparison	-	WeightedHistory.matrix_eq8_to_eq9 WeightedPinching.weighted_killed	
+28	V6.equation_ten	-	LargeBalls.q_three_card_le LargeBalls.p_wrapped LargeBalls.k_le	
+28	V6.lemma_six	-	ProjectionFamily.lemma_six WeightedPinching.weighted_pinching	
+28	V6.two_small	-	FourArms.F_four_unit	
+28	V6.proposition_five	-	Review.coefficient_iff Davies.trace_convergence LayerBound.equation_six BallLayers.forced_spin WeightedPinching.dual_order WeightedPinching.table_check WeightedPinching.weighted_killed LargeBalls.coefficient_uniform LargeBalls.equation_ten FourArms.F_two	ProjectionFamily.lemma_six OneExact.eq13
+28	V6.proposition_seven	-	OneExact.eq13 OneBounds.eq14 OneExact.sep_exact RadiusOne.matrix_off Rayleigh.rank_one_inertia	FourArms.F_two Review.coefficient_iff
+28	V6.finite_strict	-	Sharpness.F_strict	
+28	V6.equation_fifteen	-	LayerBound.F_le_three_halves Sharpness.eq15 Sharpness.eq15_a RadiusOne.classical_exact	FourArms.F_two OneExact.eq13
+28	V6.family_criterion	-	Sharpness.optimal_eq_iff Sharpness.eq15	FourArms.F_two
+28	V6.fixed_positive	-	FixedField.F_limit RadiusOne.classical_exact Rayleigh.rank_one_inertia	Sharpness.eq15
+28	Audit.pauli_support	-		
+28	Audit.trace_duality	-		
+28	Audit.clock_v4	-		
+28	Audit.comparison_two	-		
+28	Audit.recover_four_and_thirteen	-		
+28	Davies.no_dephasing	-		
+28	Review.comparison_nine_fifths	-		
+28	BallLayers.single_sphere_spin	-		
+28	BallLayers.word_outer_matrix	-		
+28	LayerBound.equation_six	-		
+28	LayerBound.full_torus_bound	-		
+28	LargeBalls.coefficient_error	-		
+28	FourArms.geometry_three	-		
+28	FourArms.geometry_four	-		
+28	FourArms.geometry_large	-		
+28	FourArms.F_two	-		
+28	FourArms.F_four_unit	-		
+28	ProjectionFamily.weighted_projections	-		
+28	PropositionFive.zero_radius	-		
+28	PropositionFive.limit_entries	-		
+28	PropositionFive.excess_sup	-		
+28	RadiusOne.classical_exact	-		
+28	RadiusOne.matrix_same	-		
+28	RadiusOne.matrix_off	-		
+28	Rayleigh.trace_norm_twice	-		
+28	OneBounds.collision_iff	-		
+28	OneBounds.eq14	-		
+28	OneExact.optimal_entangled	-		
+28	OneExact.initial_values	-		
+28	Sharpness.family_sharp	-		
+28	Sharpness.family_positive	-		
+28	FixedField.varying_balls	-		
+29	HighDim.step_inj	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.nbr_card	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.step_ne	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.not_self	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.step_back	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.nbr_symm	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.length_zero	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.coord_le	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.length_zero_iff	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.step_length	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.nbr_le	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.inward	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.outward	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.mem_diamond	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.origin_in	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.mem_sphere	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.parts_count	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.encode_inj	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.sphere_bound	-	HighDim.encode_inj HighDim.parts_count	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.mem_links	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.mem_inner	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.mem_outgoing	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.outgoing_levels	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.links_bound	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.edge_count	-	HighDim.outgoing_levels HighDim.links_bound HighDim.sphere_bound	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.sphere_power	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.edgeFactor_pos	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.edge_power	-	HighDim.sphere_power HighDim.edge_count	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.edgeFactor_le	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.step_add	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.torNbr_proj	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.proj_zero	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.ball_iff	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.proj_inj	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.edge_chart	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.proj_mem	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.active_proj	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.active_iff	-	HighDim.ball_iff HighDim.outward HighDim.proj_mem	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.active_local	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.frozen_iff	-	HighDim.active_local	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.project_rim	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.torEdge_card	-	HighDim.identifyEdges HighDim.project_rim	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.rim_iff_edge	-	HighDim.inward HighDim.frozen_iff HighDim.project_rim	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.walk_bijective	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.path_count	-	HighDim.walk_bijective HighDim.step_inj	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.val_in	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.freeZ_pos	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.freeLaw_pos	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.free_total	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.continuous_phi	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.phi_ge_one	FCD	HighDim.continuous_phi	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.rev_twice	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.val_reverse	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.freeLog_reverse	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.free_zero	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.tiltZ_pos	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.tilt_exp	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.tilt_pos	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.tilt_total	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.tilt_identity	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.partition_pos	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.law_pos	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.law_total	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.score_plus	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.weight_flip	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.magnetization_flip	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.phys_mono	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.val_mono	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.modular	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.super_bond	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.score_super	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.score_rest	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.tilt_holley	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.single_le_plus	-	HighDim.tilt_identity HighDim.tilt_holley	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.boundary_lower	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.level_exists	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.edge_pos	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.mag_edge	-	HighDim.edge_pos HighDim.single_le_plus HighDim.boundary_lower	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.mag_lower	-	HighDim.mag_edge HighDim.edge_power	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.val_set	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.row_links	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.inner_swap	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.inner_diff	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.free_diff	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.sum_diff	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.out_diff	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.field_change	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.cap_ge	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.field_bound	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.heat_ratio	-	HighDim.field_change	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.heat_rule	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.degree	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.ordered_rules	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.inner_rule	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.diamond_rules	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.testTime_pos	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.center_bound	-	Slow.spread_at_depth HighDim.diamond_rules HighDim.degree	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.center_mean	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.mean_gap	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.witness	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.persistence_witness	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.delay_quarter	-	Slow.mixTime_mem Slow.persist_time HighDim.persistence_witness	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.path_series	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.path_tail	-	HighDim.path_series HighDim.path_count Slow.exp_one_small	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.influence	-	Slow.iter_compare Slow.spread_time HighDim.diamond_rules	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.rate_pos	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.rate_two	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.floor_le_radius	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.propagation_absorbed	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.iteration_lower	-	HighDim.delay_quarter Slow.quarter_time HighDim.witness HighDim.propagation_absorbed HighDim.mag_lower	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.iteration_log	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.rate_arith	-	HighDim.iteration_log	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.lattice_lower	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.read_set	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.same_relabel	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.filled_proj	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.tor_field	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.torus_heat	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.rate_one	-	HighDim.torus_heat HighDim.heat_rule HighDim.tor_field Dynamics.Chain.generator	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.minus_distance	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.minus_mixTime	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.boundary_only	-	HighDim.torus_heat	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.frozen_minus	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.center_eq	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.torus_flow	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.torus_propagation	-	HighDim.center_bound HighDim.torus_flow Slow.same_kernel	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.torus_mag	-	HighDim.center_mean	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.magRate_pos	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.static_bounds	FCD	HighDim.mag_edge HighDim.edge_power HighDim.phi_ge_one	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.embedded_witness	-	HighDim.minus_distance HighDim.witness HighDim.mean_gap HighDim.center_bound Slow.same_distance	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.explicit_lower	FCD	HighDim.phi_ge_one HighDim.lattice_lower HighDim.frozen_minus HighDim.minus_mixTime HighDim.iteration_lower HighDim.rate_arith	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+29	HighDim.section_four	FCD	HighDim.static_bounds HighDim.explicit_lower HighDim.active_iff HighDim.center_bound Slow.spread_time Slow.quarter_time Slow.persist_time Slow.same_distance HighDim.tilt_holley HighDim.field_change HighDim.heat_ratio HighDim.continuous_phi HighDim.sphere_power HighDim.floor_le_radius	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four
+30	HighDim.Quantum.tor_symm	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.unit_radius	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.tor_degree	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.tor_no_loop	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.cross_swap	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.flip_other	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.changed_sum	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.full_energy	-	HighDim.Quantum.cross_swap HighDim.Quantum.changed_sum HighDim.Quantum.tor_no_loop HighDim.Quantum.tor_symm	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.read_eq	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.read_turn	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.read_fill	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.read_freq	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.energy_drop	-	HighDim.Quantum.full_energy HighDim.Quantum.read_freq	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.tensor_XY	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.free_flip	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.outside_freq_change	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.support_XY	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.support_Z	-	HighDim.Quantum.free_flip HighDim.Quantum.read_eq	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.modes	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.pauli_support	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.tensor_Z	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.z_components	-	HighDim.Quantum.tensor_Z	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.rim_difference	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.mode_iff	-	HighDim.Quantum.rim_difference	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.sum_abs	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.rate_floor	-	HighDim.Quantum.tor_degree HighDim.Quantum.sum_abs HighDim.cap	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.rate_matches	-	HighDim.frozenChain HighDim.torus_heat HighDim.heat_ratio	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.bohr_mem	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.local_modes	-	HighDim.Quantum.bohr_mem HighDim.Quantum.full_energy HighDim.Quantum.modes HighDim.Quantum.read_fill HighDim.Quantum.read_freq	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.supported_modes	-	HighDim.Quantum.pauli_support HighDim.Quantum.support_XY HighDim.Quantum.outside_freq_change HighDim.Quantum.free_flip HighDim.Quantum.tensor_XY HighDim.Quantum.full_energy	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.component_tensor	-	HighDim.Quantum.tensor_XY HighDim.Quantum.read_turn HighDim.Quantum.read_freq	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.component_entry	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.gain_eq	-	HighDim.Quantum.local_modes HighDim.Quantum.component_entry	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.gain_unit	-	HighDim.Quantum.gain_eq Davies.balanced_gain	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.flip_entry	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.z_entry	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.generator_eq	-	HighDim.Quantum.bohr HighDim.Quantum.full_energy HighDim.Quantum.local_modes HighDim.Quantum.component_entry HighDim.Quantum.flip_entry HighDim.Quantum.gain_unit HighDim.Quantum.z_entry Davies.pauli_Z Davies.restricted_generator	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.generator_ode	-	HighDim.Quantum.generator_eq Davies.left_deriv	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.duality	-	Audit.trace_duality	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.law_read	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.read_law	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.basis_law	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.transport_read	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.diagonal_evolution	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.diagonal_equilibrium	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.basis_error	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.matrix_eq	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.error_le	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.diagonal_upper	-	HighDim.Quantum.law_read Davies.classical_remainder	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.basis_max	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.diagonal_maximum	-	HighDim.Quantum.basis_law HighDim.Quantum.basis_max HighDim.Quantum.diagonal_upper Davies.twice_tv	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.full_lower	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.halfTimes_eq	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.time_eq	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.times_nonempty	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.time_transfer	-	HighDim.Quantum.times_nonempty HighDim.Quantum.full_lower Davies.matrix_supremum	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.diagonal_transfer	-	HighDim.Quantum.diagonal_evolution HighDim.Quantum.diagonal_equilibrium HighDim.Quantum.law_read HighDim.Quantum.read_law HighDim.Quantum.transport_read Davies.diagonal Davies.diagonal_limit	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.basis_transfer	-	HighDim.Quantum.basis_error Davies.twice_tv Davies.spectral_error Davies.difference_norm	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.diagonal_comparison	-	HighDim.Quantum.diagonal_maximum HighDim.Quantum.full_lower HighDim.Quantum.basis_error Davies.matrix_supremum Davies.trace_spectrum	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.limit_entries	-	Audit.xi_entries Davies.memory_iff HighDim.Quantum.mode_iff	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.limit_uniform	-	HighDim.Quantum.matrix_eq Davies.convergence	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.time_exists	-	HighDim.Quantum.times_nonempty Davies.halfSet_nonempty	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.time_formula	-	HighDim.Quantum.quantumTime HighDim.Quantum.halfTimes HighDim.Quantum.matrixDistance	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.fixed_boundary	-	HighDim.Quantum.time_transfer HighDim.Quantum.rate_matches HighDim.Quantum.rate_floor HighDim.Quantum.mode_iff	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.test_lower	-	HighDim.embedded_witness HighDim.center_bound HighDim.Quantum.full_lower	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.before_bound	FCD	HighDim.explicit_lower HighDim.Quantum.basis_error HighDim.phi_ge_one Davies.twice_tv	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.explicit_lower	FCD	HighDim.explicit_lower HighDim.Quantum.fixed_boundary HighDim.Quantum.time_transfer	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.section_five	FCD	HighDim.Quantum.explicit_lower HighDim.explicit_lower HighDim.phi_ge_one HighDim.heat_ratio HighDim.iteration_lower HighDim.delay_quarter Slow.spread_at_depth HighDim.Quantum.fixed_boundary HighDim.Quantum.basis_max HighDim.Quantum.basis_error Davies.twice_tv Davies.matrix_supremum Davies.halfSet_nonempty HighDim.Quantum.rate_floor HighDim.Quantum.mode_iff HighDim.Quantum.rate_matches	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.volume_pos	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.volume_le	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.log_volume	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.log_volume_le	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.beats_power	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.no_polylog	FCD	HighDim.Quantum.explicit_lower HighDim.Quantum.log_volume_le HighDim.Quantum.beats_power HighDim.Quantum.volume_le	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.polynomial_to_log	-		Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five
+30	HighDim.Quantum.no_polynomial	FCD	HighDim.Quantum.no_polylog HighDim.Quantum.polynomial_to_log	Slow.FiniteSetCriterion Gibbs.SquareEstimate Slow.mag_lower Slow.explicit_lower Slow.section_four Davies.ballBath Davies.ball_lower Davies.fixed_boundary Davies.section_five

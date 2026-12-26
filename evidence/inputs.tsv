@@ -1,0 +1,58 @@
+theorem	type_symbols	closure_symbols	interpretation	module	line
+IsingGraphBalls.Gibbs.square_gap	S	S	square bound supplied	IsingGraphBalls_B03	444
+IsingGraphBalls.Gibbs.site_gap	S	S	square bound supplied	IsingGraphBalls_B03	457
+IsingGraphBalls.Gibbs.eq2_implies_eq3	S	S	square bound supplied	IsingGraphBalls_B03	475
+IsingGraphBalls.Gibbs.set_estimate_of_eq2	S	S	square bound supplied	IsingGraphBalls_B03	491
+IsingGraphBalls.Gibbs.lemma3_of_eq2	S	S	square bound supplied	IsingGraphBalls_B03	499
+IsingGraphBalls.Gibbs.include_radius_zero	S	S	square bound for positive radii supplied	IsingGraphBalls_B03	512
+IsingGraphBalls.Gibbs.zero_beta_square	S	S	proved at beta = 0	IsingGraphBalls_B03	527
+IsingGraphBalls.Gibbs.eq3_implies_eq2	S	S	square bound is a conclusion from the set estimate	IsingGraphBalls_B03	606
+IsingGraphBalls.Gibbs.square_iff_set	S	S	equivalence of square and set estimates	IsingGraphBalls_B03	619
+IsingGraphBalls.Dynamics.influence_of_square	S	S	square bound supplied	IsingGraphBalls_B04	1334
+IsingGraphBalls.Dynamics.rapid_of_eq2	S	S	square bound supplied	IsingGraphBalls_B04	1438
+IsingGraphBalls.Dynamics.rapid_beta_zero	-	S	square bound proved internally at beta = 0	IsingGraphBalls_B04	1443
+IsingGraphBalls.Dynamics.section_three	S	S	square bound supplied	IsingGraphBalls_B04	1661
+IsingGraphBalls.Dynamics.censored_interval	S	S	square bound supplied	IsingGraphBalls_B04	2132
+IsingGraphBalls.Dynamics.section_three_intervals	S	S	square bound supplied	IsingGraphBalls_B04	2541
+IsingGraphBalls.Dynamics.rapid_by_censoring	S	S	square bound supplied	IsingGraphBalls_B04	2573
+IsingGraphBalls.Slow.phi_ge_one	FC2	FC2	2D finite-set criterion supplied	IsingGraphBalls_B05	100
+IsingGraphBalls.Slow.section_four	FC2	FC2	2D finite-set criterion supplied	IsingGraphBalls_B05	1372
+IsingGraphBalls.Slow.not_uniform_polylog	FC2	FC2	2D finite-set criterion supplied	IsingGraphBalls_B05	1475
+IsingGraphBalls.Slow.polylog_iff	SFC2	SFC2	fast-region square implication and 2D criterion supplied	IsingGraphBalls_B05	1515
+IsingGraphBalls.Davies.ball_lower	FC2	FC2	2D finite-set criterion supplied	IsingGraphBalls_B06	1705
+IsingGraphBalls.Davies.rapid_from_square	S	S	square bound supplied	IsingGraphBalls_B06	1755
+IsingGraphBalls.Davies.no_polylog	FC2	FC2	2D finite-set criterion supplied	IsingGraphBalls_B06	1763
+IsingGraphBalls.Davies.no_polynomial	FC2	FC2	2D finite-set criterion supplied	IsingGraphBalls_B06	1811
+IsingGraphBalls.Davies.section_five	SFC2	SFC2	fast-region square implication and 2D criterion supplied	IsingGraphBalls_B06	1815
+IsingGraphBalls.Audit.statics_v4	-	S	positive-radius square assumption written out	IsingGraphBalls_B07	629
+IsingGraphBalls.Audit.fast_v4	S	S	square bound supplied	IsingGraphBalls_B07	664
+IsingGraphBalls.Audit.slow_v4	-	FC2	2D IsLUB assumption written out	IsingGraphBalls_B07	671
+IsingGraphBalls.Audit.large_radius	FC2	FC2	2D finite-set criterion supplied	IsingGraphBalls_B07	711
+IsingGraphBalls.V6.square_from_positive_radii	S	S	square bound for positive radii supplied	IsingGraphBalls_B28	54
+IsingGraphBalls.V6.equation_three	S	S	square bound supplied	IsingGraphBalls_B28	65
+IsingGraphBalls.V6.lemma_three	S	S	square bound supplied	IsingGraphBalls_B28	69
+IsingGraphBalls.V6.censored_route	S	S	square bound supplied	IsingGraphBalls_B28	96
+IsingGraphBalls.V6.classical_fast	S	S	square bound supplied	IsingGraphBalls_B28	103
+IsingGraphBalls.V6.classical_slow	FC2	FC2	2D finite-set criterion supplied	IsingGraphBalls_B28	106
+IsingGraphBalls.V6.theorem_one	SFC2	SFC2	fast-region square implication and 2D criterion supplied	IsingGraphBalls_B28	113
+IsingGraphBalls.V6.quantum_linear	S	S	square bound supplied	IsingGraphBalls_B28	288
+IsingGraphBalls.V6.quantum_fast	S	S	square bound supplied	IsingGraphBalls_B28	316
+IsingGraphBalls.V6.quantum_slow	FC2	FC2	2D finite-set criterion supplied	IsingGraphBalls_B28	329
+IsingGraphBalls.V6.corollary_four	SFC2	SFC2	fast-region square implication and 2D criterion supplied	IsingGraphBalls_B28	334
+IsingGraphBalls.V6.joint_phase	SFC2	SFC2	fast-region square implication and 2D criterion supplied	IsingGraphBalls_B28	351
+IsingGraphBalls.V6.beta_zero	-	S	square bound proved internally at beta = 0	IsingGraphBalls_B28	364
+IsingGraphBalls.HighDim.phi_ge_one	FCD	FCD	dimension-dependent finite-set criterion supplied	IsingGraphBalls_B29	606
+IsingGraphBalls.HighDim.static_bounds	FCD	FCD	dimension-dependent finite-set criterion supplied	IsingGraphBalls_B29	1503
+IsingGraphBalls.HighDim.explicit_lower	FCD	FCD	dimension-dependent finite-set criterion supplied	IsingGraphBalls_B29	1521
+IsingGraphBalls.HighDim.section_four	FCD	FCD	dimension-dependent finite-set criterion supplied	IsingGraphBalls_B29	1530
+IsingGraphBalls.HighDim.Quantum.before_bound	FCD	FCD	dimension-dependent finite-set criterion supplied	IsingGraphBalls_B30	856
+IsingGraphBalls.HighDim.Quantum.explicit_lower	FCD	FCD	dimension-dependent finite-set criterion supplied	IsingGraphBalls_B30	877
+IsingGraphBalls.HighDim.Quantum.section_five	FCD	FCD	dimension-dependent finite-set criterion supplied	IsingGraphBalls_B30	887
+IsingGraphBalls.HighDim.Quantum.no_polylog	FCD	FCD	dimension-dependent finite-set criterion supplied	IsingGraphBalls_B30	978
+IsingGraphBalls.HighDim.Quantum.no_polynomial	FCD	FCD	dimension-dependent finite-set criterion supplied	IsingGraphBalls_B30	1021
+IsingGraphBalls.Final.fast	S	S	square bound supplied	IsingGraphBalls_B31	25
+IsingGraphBalls.Final.slow	FC2	FC2	2D finite-set criterion supplied	IsingGraphBalls_B31	38
+IsingGraphBalls.Final.phase	SFC2	SFC2	fast-region square implication and 2D criterion supplied	IsingGraphBalls_B31	56
+IsingGraphBalls.Final.sections_four_five	FCD	FCD	dimension-dependent finite-set criterion supplied	IsingGraphBalls_B31	110
+IsingGraphBalls.Final.no_minus_polylog	FCD	FCD	dimension-dependent finite-set criterion supplied	IsingGraphBalls_B31	136
+IsingGraphBalls.Final.obstructions	FCD	FCD	dimension-dependent finite-set criterion supplied	IsingGraphBalls_B31	153

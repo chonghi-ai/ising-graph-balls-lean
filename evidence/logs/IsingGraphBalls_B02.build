@@ -1,0 +1,7 @@
+'IsingGraphBalls.Gibbs.joint_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingGraphBalls.Gibbs.resample_plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingGraphBalls.Gibbs.block_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingGraphBalls.Gibbs.radial_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingGraphBalls.Gibbs.lemma3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingGraphBalls.Gibbs.heat_bath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingGraphBalls.Gibbs.zero_beta_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]

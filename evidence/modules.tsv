@@ -1,0 +1,26 @@
+module	lines	named	private	constants	theorem_constants	imports
+IsingGraphBalls_B01	1295	74	15	362	255	
+IsingGraphBalls_B02	1087	67	1	224	163	IsingGraphBalls_B01
+IsingGraphBalls_B03	637	48	0	79	67	IsingGraphBalls_B02
+IsingGraphBalls_B04	2622	185	0	420	326	IsingGraphBalls_B03
+IsingGraphBalls_B05	1546	118	0	298	256	IsingGraphBalls_B04
+IsingGraphBalls_B06	2445	190	0	518	372	IsingGraphBalls_B05
+IsingGraphBalls_B07	1086	46	0	119	92	IsingGraphBalls_B06
+IsingGraphBalls_B08	1076	56	0	140	111	IsingGraphBalls_B06
+IsingGraphBalls_B10	390	21	0	68	56	IsingGraphBalls_B06
+IsingGraphBalls_B16	903	53	0	114	81	IsingGraphBalls_B07,IsingGraphBalls_B10
+IsingGraphBalls_B17	823	76	2	148	129	IsingGraphBalls_B16
+IsingGraphBalls_B18	415	50	0	79	70	IsingGraphBalls_B17
+IsingGraphBalls_B19	920	67	0	300	287	IsingGraphBalls_B18
+IsingGraphBalls_B20	945	90	0	185	155	IsingGraphBalls_B19
+IsingGraphBalls_B21	513	43	0	66	52	IsingGraphBalls_B08,IsingGraphBalls_B20
+IsingGraphBalls_B22	830	80	0	139	111	IsingGraphBalls_B21
+IsingGraphBalls_B23	832	71	0	120	94	IsingGraphBalls_B22
+IsingGraphBalls_B24	717	70	0	113	95	IsingGraphBalls_B23
+IsingGraphBalls_B25	614	66	0	123	108	IsingGraphBalls_B24
+IsingGraphBalls_B26	683	71	0	133	99	IsingGraphBalls_B25
+IsingGraphBalls_B27	788	78	0	130	109	IsingGraphBalls_B26
+IsingGraphBalls_B28	456	35	0	61	51	IsingGraphBalls_B27
+IsingGraphBalls_B29	1549	132	0	347	267	IsingGraphBalls_B05
+IsingGraphBalls_B30	1028	76	0	176	139	IsingGraphBalls_B07,IsingGraphBalls_B29
+IsingGraphBalls_B31	162	10	0	24	23	IsingGraphBalls_B28,IsingGraphBalls_B29,IsingGraphBalls_B30

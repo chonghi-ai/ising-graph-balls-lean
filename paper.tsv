@@ -1,0 +1,23 @@
+id	result	label	v9_tex_lines	symbols	roots	scope
+T1	Theorem 1	th:main	135-148	SFC2	V6.theorem_one Final.phase	Planar classical phase diagram. The fast branch uses fast region ⇒ (2). The slow branch uses FC₂.
+E01	Equation (1)	eq:tv	138-141	S	V6.classical_fast V6.censored_route Dynamics.explicit_bound	Classical total variation bound from (2), including the direct proof with C = 1.
+E02	Equation (2)	eq:weak	191-194	S	V6.square_from_positive_radii Gibbs.include_radius_zero Gibbs.zero_beta_square	Square estimate (S). Supplied for the general fast regime, proved at β = 0.
+E03	Equation (3)	eq:set	211-215	S	V6.equation_three Gibbs.eq2_implies_eq3 Gibbs.set_estimate_of_eq2	Set estimate derived from (2).
+L2	Lemma 2	lem:geometry	226-231	-	V6.lemma_two Audit.geometry_v4 eight_lines	Geometry of the lift. At most eight lines cover the exterior neighbours.
+L3	Lemma 3	lem:influence	269-279	S	V6.lemma_three Gibbs.lemma3 Gibbs.influence_sum	Single-site and summed influence estimates given (2).
+E04	Equation (4)	eq:block	377-380	-	V6.equation_four Dynamics.average_eq Dynamics.equation_four	Block contraction under the local Influence and Relaxed hypotheses.
+C4	Corollary 4	cor:quantum	522-533	SFC2	V6.corollary_four Final.phase	Quantum classification for each fixed κ ≥ 0 using fast region ⇒ (2) and FC₂.
+P5	Proposition 5	prop:sharp	600-618	-	V6.proposition_five Sharpness.admissible_univ PropositionFive.proposition_five	Optimal common coefficient 9/5 at κ = 0 and refinements for radii ≥ 2.
+E05	Equation (5)	eq:comparison	602-606	-	V6.equation_five Review.coefficient_iff PropositionFive.excess_sup	Two-sided comparison for the full trace norm and twice the classical distance.
+E06	Equation (6)	eq:layers	610-615	-	LayerBound.equation_six LayerBound.layer_formula LargeBalls.coefficient_error LargeBalls.uniform_bigO_with	Layer bound for radii ≥ 2 with a uniform per-site estimate.
+E07	Equation (7)	eq:balanced	632-636	-	Davies.balanced_gain BallLayers.label_iff V6.equation_seven V6.gain_and_loss	Balanced transverse couplings and the gain and loss terms.
+E08	Equation (8)	eq:word	665-668	-	WeightedHistory.matrix_word_iff WeightedHistory.local_to_eq8 BallLayers.eq8_of_tests LayerBound.word_layers FourArms.word_prices	Matrix word bound as a hypothesis for (9), with sufficient tests for concrete weights.
+E09	Equation (9)	eq:sum	669-673	-	V6.word_comparison WeightedHistory.matrix_eq8_to_eq9 WeightedHistory.eq8_to_eq9	Summation over histories subject to (8).
+E10	Equation (10)	eq:large	744-748	-	V6.equation_ten LargeBalls.fraction_eq LargeBalls.fraction_bound LargeBalls.F_large LargeBalls.coefficient_uniform	Coefficient bound for proper balls of radius ≥ 3. The full torus is handled separately.
+L6	Lemma 6	lem:weighted	776-791	-	V6.lemma_six ProjectionFamily.lemma_six ProjectionFamily.weighted_projections	Weighted pinching in finite dimension. Zero projections are allowed.
+E11	Equation (11)	eq:weights	780-784	-	WeightedPinching.scalar_certificate WeightedPinching.sandwich_identity	Sufficient scalar condition on the weights.
+E12	Equation (12)	eq:weighted	786-790	-	WeightedPinching.dual_order WeightedPinching.weighted_pinching V6.lemma_six	Trace norm estimate under (11) for positive semidefinite inputs.
+P7	Proposition 7	prop:one	880-892	-	V6.proposition_seven OneExact.proposition_seven	Radius-one distances with κ = 0. Exact values at β = 0 and bounds at finite β.
+E13	Equation (13)	eq:one-exact	882-885	-	OneExact.eq13 OneExact.sep_exact OneExact.initial_values	Exact unrestricted and separable distances for β = 0.
+E14	Equation (14)	eq:one-bounds	887-891	-	OneBounds.eq14 OneBounds.eq14_zero OneBounds.product_lower OneBounds.collision_block	Upper and lower bounds for finite inverse temperature.
+E15	Equation (15)	eq:one-sharp	978-983	-	V6.equation_fifteen Sharpness.eq15_explicit	Sequence criterion for approaching 9/5 on nonempty active sets.

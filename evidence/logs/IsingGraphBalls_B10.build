@@ -1,0 +1,6 @@
+'IsingGraphBalls.WeightedPinching.weighted_pinching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingGraphBalls.WeightedPinching.table_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingGraphBalls.WeightedPinching.cycle_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingGraphBalls.WeightedPinching.frozen_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingGraphBalls.WeightedPinching.bath_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingGraphBalls.WeightedPinching.outer_count' depends on axioms: [propext, Classical.choice, Quot.sound]
