@@ -1,5 +1,9 @@
 # Lean 4 proofs for Ising graph balls
 
+**Author** — Tsung-Hsi Tsai
+
+**RC2** · [MIT License](LICENSE) · [Third-party notices](NOTICE.md) · Copyright (c) 2026 Academia Sinica
+
 This project accompanies *Classical and quantum rapid mixing on graph balls of the two-dimensional Ising torus*. Start with the [paper guide](PAPER.md) for links to all seven numbered results and fifteen equations, or open [the joint entry point](IsingGraphBalls_B31.lean).
 
 **Scope.** The planar classification takes two explicit hypotheses. The fast region must imply the centred-square estimate (2), and the planar finite-set criterion must identify the critical point. The higher-dimensional lower bounds take the corresponding dimension-dependent criterion. The sharp comparison coefficient, weighted pinching and radius-one results are independent of those phase assumptions.
@@ -63,5 +67,5 @@ Read the theorem type together with its axiom list. Hypotheses such as the squar
 - [evidence/inventory.json](evidence/inventory.json) contains the saved Lean inventory. [evidence/theorems.tsv](evidence/theorems.tsv) lists 1,873 source theorems and lemmas. [evidence/checks.tsv](evidence/checks.tsv) lists dependency tests. The audit regenerates these two tables plus modules, integrations, inputs, intermediates and paper_roots. The last table projects the archived links onto the 22 numbered items.
 - [evidence/logs](evidence/logs) preserves the historical module build and replay records, including empty build logs where compilation emitted no text. The source log is restricted to the 41 unchanged Lean and dependency inputs in [sources.sha256](sources.sha256). [SHA256SUMS](SHA256SUMS) covers this distribution.
 - The original revision 6 archive identified in the paper has SHA-256 `f42d31f7ed5479b2f1571ccc5dcbab89a19c11e1e111e44abd7b8630b922cf69`. Its contents also included the earlier manuscript and editorial material. This distribution omits those files, uses a standalone audit and retains the original proof sources. The archived hash identifies that earlier package only.
-- AI tools contributed to the mathematical development, writing, Lean formalization and review. The accompanying paper describes these contributions. The correspondence between the paper and the formal statements requires separate mathematical assessment.
+- Under the author’s direction, ChatGPT and Claude carried out the mathematical derivations, wrote the manuscript and formalized the proofs in Lean. The paper describes AI involvement and the limits of human review. The correspondence between the paper and the formal statements requires separate mathematical assessment.
 - See [distribution notes](NOTICE.md) for the scope of this package.
